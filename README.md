@@ -44,6 +44,10 @@ git submodule update --init || git submodule add https://github.com/1eedaegon/zo
 
 [What a note can hold](https://1eedaegon.github.io/zola-theme-void/posts/writing/) · [The settings of the theme](https://1eedaegon.github.io/zola-theme-void/posts/configure/) · [Languages, pages and search](https://1eedaegon.github.io/zola-theme-void/posts/site/)
 
+## Search engines
+
+Nothing to set. The theme gives each page a description, the author (the GitHub account the site is published under), a picture for link previews, structured data and a clean sitemap. When you register the site with Google Search Console or Naver Search Advisor, paste the code they give you in `google_site_verification` or `naver_site_verification` of `config.toml`.
+
 ## One language or two
 
 The site is in English, with Korean beside it under `/ko/`.

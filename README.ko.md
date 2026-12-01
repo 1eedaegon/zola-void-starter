@@ -46,6 +46,10 @@ git submodule update --init || git submodule add https://github.com/1eedaegon/zo
 
 [노트에 쓸 수 있는 것](https://1eedaegon.github.io/zola-theme-void/ko/posts/writing/) · [테마 설정](https://1eedaegon.github.io/zola-theme-void/ko/posts/configure/) · [여러 언어, 페이지 나누기, 검색](https://1eedaegon.github.io/zola-theme-void/ko/posts/site/)
 
+## 검색엔진
+
+설정할 것이 없습니다. 페이지별 설명, 저자(사이트를 발행한 GitHub 계정), 링크 미리보기 그림, 구조화 데이터, 정리된 sitemap을 테마가 알아서 넣습니다. Google Search Console이나 네이버 서치어드바이저에 사이트를 등록할 때 받는 확인 코드만 `config.toml`의 `google_site_verification`, `naver_site_verification`에 붙여 넣으면 됩니다.
+
 ## 언어 정하기
 
 처음에는 영어가 기본이고 한국어가 `/ko/` 아래에 함께 있습니다.

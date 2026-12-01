@@ -61,10 +61,15 @@ nav = [
 ]
 # The small label above the title of the homepage
 eyebrow = "notes"
-# The author of the notes that do not name theirs
+# The author of the notes that do not name theirs, and where the author can be found. Left empty,
+# they are the GitHub account the site is published under and its profile.
 author = ""
-# The picture of link previews: a file of `static`, or a full address
+author_url = ""
+# The picture of link previews: a file of `static`, or a full address. Left empty, a card of the theme.
 image = ""
+# The codes Google Search Console and Naver Search Advisor give to prove the site is yours
+google_site_verification = ""
+naver_site_verification = ""
 # The page that searches: with it, the homepage has a search field
 search_page = "search.md"
 # How many notes the homepage lists before it sends to the section for the rest. 0 lists them all.
