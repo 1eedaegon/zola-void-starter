@@ -1,0 +1,4 @@
+# What Zola writes
+public/
+static/processed_images/
+.DS_Store

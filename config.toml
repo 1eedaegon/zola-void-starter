@@ -1,0 +1,73 @@
+# Change the next three lines, then write in content/posts.
+# When the site is published by the workflow of this repository, GitHub gives the address:
+# base_url is only used when you build elsewhere.
+base_url = "https://example.org"
+title = "notes"
+description = "Notes, written in Markdown."
+
+# English is the language of the site. Korean is added below, under /ko/.
+default_language = "en"
+
+theme = "void"
+
+compile_sass = false
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+# The index read by the search fields
+build_search_index = true
+
+taxonomies = [
+    # Each tag has a feed. A tag and a series list their notes ten at a time.
+    { name = "tags", feed = true, paginate_by = 10 },
+    { name = "series", paginate_by = 10 },
+]
+
+[search]
+index_format = "fuse_json"
+
+[markdown]
+# `> [!NOTE]` and its kin
+github_alerts = true
+# A term, then `: what it means`
+definition_list = true
+# A link on each heading to itself
+insert_anchor_links = "right"
+
+[markdown.highlighting]
+# Code is coloured for both schemes, and follows the switch of the header
+light_theme = "github-light"
+dark_theme = "github-dark"
+
+# A second language. To write in English only, delete this block and the files named *.ko.md.
+[languages.ko]
+title = "노트"
+description = "Markdown으로 쓴 노트."
+generate_feeds = true
+build_search_index = true
+taxonomies = [
+    { name = "tags", feed = true, paginate_by = 10 },
+    { name = "series", paginate_by = 10 },
+]
+
+[extra]
+# The section listed on the homepage
+posts_section = "posts/_index.md"
+# The links of the header. A link takes its name in another language under the code of that language.
+nav = [
+    { name = "series", url = "series", ko = "시리즈" },
+    { name = "tags", url = "tags", ko = "태그" },
+    { name = "search", url = "search", ko = "검색" },
+    { name = "about", url = "about", ko = "소개" },
+]
+# The small label above the title of the homepage
+eyebrow = "notes"
+# The author of the notes that do not name theirs
+author = ""
+# The picture of link previews: a file of `static`, or a full address
+image = ""
+# The page that searches: with it, the homepage has a search field
+search_page = "search.md"
+# How many notes the homepage lists before it sends to the section for the rest. 0 lists them all.
+home_limit = 0
+# Whether every note opens with the list of its headings
+toc = false
